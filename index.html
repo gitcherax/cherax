@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta content="width=device-width, initial-scale=1, maximum-scale=5, minimum-scale=1" name="viewport" />
+    <title>Download Mod Menu . GitHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="grid-bg"></div>
+    <div class="vignette"></div>
+    <div class="scan-sweep"></div>
+    <div class="crt-overlay"></div>
+    <div class="corner-frame">
+        <span class="corner cf-tl"></span><span class="corner cf-tr"></span>
+        <span class="corner cf-bl"></span><span class="corner cf-br"></span>
+    </div>
+    <div id="particles"></div>
+
+    <main class="stage">
+        <section class="terminal" id="terminal">
+            <div class="terminal-edge"></div>
+
+            <header class="term-head">
+                <span class="eyebrow">// LOADOUT.SYS<span class="cursor">_</span></span>
+                <span class="build-tag">BUILD 2027</span>
+            </header>
+
+            <h1 class="glitch-title" data-text="MOD MENU">GTA Mod Menu</h1>
+            <p class="term-sub">Full Version Free Download</p>
+            <div class="hazard-rule"></div>
+
+            <div class="mod-features">
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">Aim Assist</span></div>
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">Extended View Distance</span></div>
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">Speed Boost</span></div>
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">Unlimited Resources</span></div>
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">No Recoil Sway</span></div>
+                <div class="mod-feature"><span class="badge">[+]</span><span class="name">Auto Loot</span></div>
+            </div>
+
+            <div class="reticle-wrap">
+                <svg class="reticle-svg" viewBox="0 0 180 180">
+                    <defs>
+                        <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#FF3B3B" />
+                            <stop offset="50%" stop-color="#FFB020" />
+                            <stop offset="100%" stop-color="#4CF3FF" />
+                        </linearGradient>
+                    </defs>
+                    <circle class="ret-track" cx="90" cy="90" r="76"></circle>
+                    <circle class="ret-arc" id="retArc" cx="90" cy="90" r="76"></circle>
+                    <g id="tickGroup"></g>
+                </svg>
+                <div class="reticle-num" id="reticleNum">5</div>
+            </div>
+
+            <div class="prog-rail">
+                <span class="prog-pct" id="progPct">0%</span>
+                <div class="prog-bar" id="progBar"></div>
+            </div>
+
+            <button class="term-btn" id="enterBtn" type="button">
+                <span>Enter Mod Menu</span><span class="btn-arrow">➤</span>
+            </button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
